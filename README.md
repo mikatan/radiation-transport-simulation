@@ -1,3 +1,6 @@
+![image.png](/images/key-fig.png)
+**Figure 3**: Three plots showing 150,000 photons fired from a left-to-right emitter toward a detector.
+
 ## 1. **Research Question**
 
 How can you determine the location of bones using photons?
@@ -78,7 +81,7 @@ I used AI to clarify my understanding, especially of the Klein-Nishina rejection
 
 ## 8. **Going Further**
 
-![image.png](attachment:image.png)
+![image.png](/images/scattered.png)
 
 **Figure 4**: Photon and Electron model
 
