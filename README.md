@@ -78,7 +78,7 @@ I used AI to clarify my understanding, especially of the Klein-Nishina rejection
 
 ## 8. **Going Further**
 
-![image.png](attachment:image.png)
+![image.png](/images/scattered.png)
 
 **Figure 4**: Photon and Electron model
 
